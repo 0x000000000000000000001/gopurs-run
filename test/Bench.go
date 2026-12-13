@@ -1,10 +1,7 @@
-package Test_Bench
+package bench
 
-import (
-	"runtime"
-)
+import "runtime"
 
-func Gc(_ interface{}) interface{} {
+func Gc() {
 	runtime.GC()
-	return nil
 }

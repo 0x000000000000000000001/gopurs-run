@@ -1,1 +1,79 @@
-spago.go.yaml
+package:
+  name: run
+  dependencies:
+    - aff
+    - control
+    - effect
+    - either
+    - free
+    - maybe
+    - newtype
+    - partial
+    - prelude
+    - tailrec
+    - tuples
+    - type-equality
+    - typelevel-prelude
+    - unsafe-coerce
+    - variant
+
+  test:
+    main: Test.Main
+    dependencies:
+      - arrays
+      - assert
+      - console
+      - foldable-traversable
+      - identity
+      - minibench
+      - refs
+      - transformers
+
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    aff:
+      path: "../gopurs-aff"
+    arrays:
+      path: "../gopurs-arrays"
+    assert:
+      path: "../gopurs-assert"
+    console:
+      path: "../gopurs-console"
+    datetime:
+      path: "../gopurs-datetime"
+    effect:
+      path: "../gopurs-effect"
+    enums:
+      path: "../gopurs-enums"
+    exceptions:
+      path: "../gopurs-exceptions"
+    foldable-traversable:
+      path: "../gopurs-foldable-traversable"
+    free:
+      path: "../gopurs-free"
+    functions:
+      path: "../gopurs-functions"
+    integers:
+      path: "../gopurs-integers"
+    lazy:
+      path: "../gopurs-lazy"
+    numbers:
+      path: "../gopurs-numbers"
+    ordered-collections:
+      path: "../gopurs-ordered-collections"
+    partial:
+      path: "../gopurs-partial"
+    prelude:
+      path: "../gopurs-prelude"
+    refs:
+      path: "../gopurs-refs"
+    st:
+      path: "../gopurs-st"
+    unfoldable:
+      path: "../gopurs-unfoldable"
+    unsafe-coerce:
+      path: "../gopurs-unsafe-coerce"
+    variant:
+      path: "../gopurs-variant"

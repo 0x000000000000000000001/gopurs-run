@@ -1,16 +1,7 @@
-package Test_Examples
+package examples
 
-import (
-	"gopurs/output/gopurs_runtime"
-	"time"
-)
+import "time"
 
-func SetTimeout(ms interface{}, f func(interface{}) interface{}) func(interface{}) interface{} {
-	return func(_ interface{}) interface{} {
-		go func() {
-			time.Sleep(time.Duration(ms.(int)) * time.Millisecond)
-			f(nil)
-		}()
-		return nil
-	}
+func SetTimeout(ms int64, f func()) {
+	time.AfterFunc(time.Duration(ms)*time.Millisecond, f)
 }
